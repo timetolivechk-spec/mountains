@@ -1,0 +1,18 @@
+00:00.336  blend            | Read blend: "/home/claude/nature/scene2.blend"
+00:00.841  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:18.394  render           | Saved: 'hero/s1_rassvet_sky.png'
+RENDER s1_rassvet sky 17.6 s
+00:36.144  render           | Saved: 'hero/s2_vershina_sky.png'
+RENDER s2_vershina sky 17.7 s
+00:50.322  render           | Saved: 'hero/s3_u_vody_sky.png'
+RENDER s3_u_vody sky 14.2 s
+01:04.767  render           | Saved: 'hero/s4_polet_sky.png'
+RENDER s4_polet sky 14.4 s
+01:19.836  render           | Saved: 'hero/s5_cherez_sky.png'
+RENDER s5_cherez sky 15.1 s
+01:34.640  render           | Saved: 'hero/s6_les_sky.png'
+RENDER s6_les sky 14.8 s
+01:48.895  render           | Saved: 'hero/s7_zoloto_sky.png'
+RENDER s7_zoloto sky 14.3 s
+02:03.820  render           | Saved: 'hero/s8_final_sky.png'
+RENDER s8_final sky 14.9 s

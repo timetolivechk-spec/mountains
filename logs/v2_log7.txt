@@ -1,0 +1,17 @@
+s8_final frame 0/480 4s
+s8_final frame 30/480 140s
+s8_final frame 60/480 275s
+s8_final frame 90/480 405s
+s8_final frame 120/480 533s
+s8_final frame 150/480 663s
+s8_final frame 180/480 802s
+s8_final frame 210/480 944s
+s8_final frame 240/480 1081s
+s8_final frame 270/480 1219s
+s8_final frame 300/480 1358s
+s8_final frame 330/480 1505s
+s8_final frame 360/480 1642s
+s8_final frame 390/480 1780s
+s8_final frame 420/480 1923s
+s8_final frame 450/480 2073s
+done shots3/shot7.mp4

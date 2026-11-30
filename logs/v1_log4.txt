@@ -1,0 +1,17 @@
+s5_cherez frame 0/480 2s
+s5_cherez frame 30/480 58s
+s5_cherez frame 60/480 112s
+s5_cherez frame 90/480 168s
+s5_cherez frame 120/480 220s
+s5_cherez frame 150/480 277s
+s5_cherez frame 180/480 335s
+s5_cherez frame 210/480 389s
+s5_cherez frame 240/480 445s
+s5_cherez frame 270/480 499s
+s5_cherez frame 300/480 554s
+s5_cherez frame 330/480 609s
+s5_cherez frame 360/480 663s
+s5_cherez frame 390/480 715s
+s5_cherez frame 420/480 769s
+s5_cherez frame 450/480 822s
+done shots_out/shot4.mp4

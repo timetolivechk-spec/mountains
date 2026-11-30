@@ -1,0 +1,18 @@
+00:00.476  blend            | Read blend: "/home/claude/nature/scene2.blend"
+00:01.087  cycles           | WARNING CUEW initialization failed: Error opening the library
+03:39.823  render           | Saved: 'hero/s1_rassvet_beauty.png'
+RENDER s1_rassvet beauty 218.7 s
+06:13.605  render           | Saved: 'hero/s2_vershina_beauty.png'
+RENDER s2_vershina beauty 153.8 s
+09:25.011  render           | Saved: 'hero/s3_u_vody_beauty.png'
+RENDER s3_u_vody beauty 191.4 s
+13:07.849  render           | Saved: 'hero/s4_polet_beauty.png'
+RENDER s4_polet beauty 222.8 s
+16:50.875  render           | Saved: 'hero/s5_cherez_beauty.png'
+RENDER s5_cherez beauty 223.0 s
+22:02.868  render           | Saved: 'hero/s6_les_beauty.png'
+RENDER s6_les beauty 312.0 s
+24:53.817  render           | Saved: 'hero/s7_zoloto_beauty.png'
+RENDER s7_zoloto beauty 170.9 s
+27:43.258  render           | Saved: 'hero/s8_final_beauty.png'
+RENDER s8_final beauty 169.4 s

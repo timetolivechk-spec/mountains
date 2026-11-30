@@ -1,0 +1,4 @@
+00:00.319  blend            | Read blend: "/home/claude/nature/scene2.blend"
+00:00.829  cycles           | WARNING CUEW initialization failed: Error opening the library
+00:33.807  render           | Saved: 'test/s1_rassvet_beauty.png'
+RENDER s1_rassvet beauty 33.0 s

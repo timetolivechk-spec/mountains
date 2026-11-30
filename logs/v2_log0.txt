@@ -1,0 +1,17 @@
+s1_rassvet frame 0/480 3s
+s1_rassvet frame 30/480 139s
+s1_rassvet frame 60/480 270s
+s1_rassvet frame 90/480 397s
+s1_rassvet frame 120/480 528s
+s1_rassvet frame 150/480 667s
+s1_rassvet frame 180/480 806s
+s1_rassvet frame 210/480 945s
+s1_rassvet frame 240/480 1083s
+s1_rassvet frame 270/480 1221s
+s1_rassvet frame 300/480 1369s
+s1_rassvet frame 330/480 1505s
+s1_rassvet frame 360/480 1643s
+s1_rassvet frame 390/480 1787s
+s1_rassvet frame 420/480 1935s
+s1_rassvet frame 450/480 2091s
+done shots3/shot0.mp4

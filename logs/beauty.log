@@ -1,0 +1,4 @@
+00:00.368  blend            | Read blend: "/home/claude/nature/scene.blend"
+00:01.125  cycles           | WARNING CUEW initialization failed: Error opening the library
+12:59.206  render           | Saved: '/home/claude/nature/beauty4k.png'
+RENDER_TIME 778.1 s

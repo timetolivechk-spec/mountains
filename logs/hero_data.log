@@ -1,0 +1,17 @@
+00:00.310  blend            | Read blend: "/home/claude/nature/scene2.blend"
+00:17.784  render           | Saved: 'hero/s1_rassvet_data.png'
+RENDER s1_rassvet data 16.3 s
+00:27.211  render           | Saved: 'hero/s2_vershina_data.png'
+RENDER s2_vershina data 9.4 s
+00:39.024  render           | Saved: 'hero/s3_u_vody_data.png'
+RENDER s3_u_vody data 11.8 s
+00:54.416  render           | Saved: 'hero/s4_polet_data.png'
+RENDER s4_polet data 15.4 s
+01:08.309  render           | Saved: 'hero/s5_cherez_data.png'
+RENDER s5_cherez data 13.9 s
+01:24.005  render           | Saved: 'hero/s6_les_data.png'
+RENDER s6_les data 15.7 s
+01:36.537  render           | Saved: 'hero/s7_zoloto_data.png'
+RENDER s7_zoloto data 12.5 s
+01:49.045  render           | Saved: 'hero/s8_final_data.png'
+RENDER s8_final data 12.5 s

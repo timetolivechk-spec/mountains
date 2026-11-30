@@ -1,0 +1,17 @@
+s6_les frame 0/480 3s
+s6_les frame 30/480 94s
+s6_les frame 60/480 185s
+s6_les frame 90/480 275s
+s6_les frame 120/480 368s
+s6_les frame 150/480 465s
+s6_les frame 180/480 566s
+s6_les frame 210/480 670s
+s6_les frame 240/480 781s
+s6_les frame 270/480 903s
+s6_les frame 300/480 1013s
+s6_les frame 330/480 1123s
+s6_les frame 360/480 1249s
+s6_les frame 390/480 1376s
+s6_les frame 420/480 1504s
+s6_les frame 450/480 1643s
+done shots3/shot5.mp4

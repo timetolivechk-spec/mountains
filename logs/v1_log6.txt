@@ -1,0 +1,17 @@
+s7_zoloto frame 0/480 2s
+s7_zoloto frame 30/480 67s
+s7_zoloto frame 60/480 130s
+s7_zoloto frame 90/480 195s
+s7_zoloto frame 120/480 259s
+s7_zoloto frame 150/480 332s
+s7_zoloto frame 180/480 408s
+s7_zoloto frame 210/480 477s
+s7_zoloto frame 240/480 545s
+s7_zoloto frame 270/480 611s
+s7_zoloto frame 300/480 675s
+s7_zoloto frame 330/480 739s
+s7_zoloto frame 360/480 805s
+s7_zoloto frame 390/480 869s
+s7_zoloto frame 420/480 932s
+s7_zoloto frame 450/480 997s
+done shots_out/shot6.mp4

@@ -1,0 +1,17 @@
+s3_u_vody frame 0/480 4s
+s3_u_vody frame 30/480 137s
+s3_u_vody frame 60/480 242s
+s3_u_vody frame 90/480 348s
+s3_u_vody frame 120/480 455s
+s3_u_vody frame 150/480 570s
+s3_u_vody frame 180/480 681s
+s3_u_vody frame 210/480 807s
+s3_u_vody frame 240/480 934s
+s3_u_vody frame 270/480 1072s
+s3_u_vody frame 300/480 1209s
+s3_u_vody frame 330/480 1343s
+s3_u_vody frame 360/480 1481s
+s3_u_vody frame 390/480 1627s
+s3_u_vody frame 420/480 1776s
+s3_u_vody frame 450/480 1918s
+done shots3/shot2.mp4

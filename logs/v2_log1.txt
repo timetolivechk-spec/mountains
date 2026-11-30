@@ -1,0 +1,17 @@
+s2_vershina frame 0/480 1s
+s2_vershina frame 30/480 25s
+s2_vershina frame 60/480 49s
+s2_vershina frame 90/480 75s
+s2_vershina frame 120/480 107s
+s2_vershina frame 150/480 137s
+s2_vershina frame 180/480 172s
+s2_vershina frame 210/480 198s
+s2_vershina frame 240/480 224s
+s2_vershina frame 270/480 254s
+s2_vershina frame 300/480 278s
+s2_vershina frame 330/480 305s
+s2_vershina frame 360/480 329s
+s2_vershina frame 390/480 352s
+s2_vershina frame 420/480 376s
+s2_vershina frame 450/480 401s
+done shots3/shot1.mp4

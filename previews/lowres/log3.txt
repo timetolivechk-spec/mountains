@@ -1,0 +1,17 @@
+s4_polet frame 0/480 0s
+s4_polet frame 30/480 11s
+s4_polet frame 60/480 23s
+s4_polet frame 90/480 34s
+s4_polet frame 120/480 44s
+s4_polet frame 150/480 55s
+s4_polet frame 180/480 73s
+s4_polet frame 210/480 85s
+s4_polet frame 240/480 95s
+s4_polet frame 270/480 106s
+s4_polet frame 300/480 124s
+s4_polet frame 330/480 137s
+s4_polet frame 360/480 152s
+s4_polet frame 390/480 167s
+s4_polet frame 420/480 178s
+s4_polet frame 450/480 189s
+done lowres/shot3.mp4
